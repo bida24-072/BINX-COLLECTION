@@ -144,7 +144,30 @@
         <p>We use cookies to give you the best experience on our site. By continuing, you agree to our use of cookies.</p>
         <button class="cookie-btn" onclick="acceptCookies()">Accept Cookies</button>
     </div>
-
+    <!-- CART DRAWER -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCartDrawer()"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <span class="close-cart" onclick="toggleCartDrawer()">&times;</span>
+        </div>
+        
+        <div class="cart-items" id="cartItemsContainer">
+            <!-- Items will be injected here by JS -->
+            <p style="text-align:center; color:#888;">Your bag is empty.</p>
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalPrice">P0.00</span>
+            </div>
+            <button class="btn-whatsapp" onclick="checkoutWhatsApp()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12.031 0C5.383 0 0 5.383 0 12.031c0 2.128.552 4.195 1.6 6.016L.033 24l6.102-1.6C7.94 23.447 9.95 24 12.031 24 18.68 24 24.062 18.617 24.062 12.031 24.062 5.383 18.68 0 12.031 0zm0 22.022c-1.84 0-3.64-.494-5.214-1.43l-.374-.222-3.878 1.017 1.035-3.785-.243-.39c-1.022-1.634-1.56-3.517-1.56-5.18 0-5.44 4.43-9.87 9.87-9.87 5.44 0 9.87 4.43 9.87 9.87 0 5.44-4.43 9.87-9.87 9.87zm5.414-7.39c-.297-.148-1.757-.866-2.028-.965-.272-.098-.47-.148-.668.148-.198.297-.767.965-.94 1.163-.173.198-.347.222-.644.074-.297-.148-1.253-.462-2.386-1.473-.88-.785-1.473-1.756-1.646-2.053-.173-.297-.02-.457.13-.605.134-.134.298-.347.446-.52.148-.173.198-.297.298-.495.1-.198.05-.37-.025-.52-.075-.148-.668-1.61-.915-2.205-.242-.58-.487-.5-.668-.51-.173-.01-.37-.01-.57-.01-.198 0-.52.074-.792.37-.272.298-1.04 1.017-1.04 2.48 0 1.46 1.065 2.873 1.213 3.07.148.198 2.097 3.202 5.08 4.49.71.306 1.263.49 1.694.626.714.227 1.364.195 1.877.118.573-.085 1.757-.717 2.005-1.41.248-.693.248-1.288.173-1.41-.074-.122-.272-.198-.57-.346z"/></svg>
+                Checkout via WhatsApp
+            </button>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
