@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | BINX COLLECTION</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">BINX</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop Collection</a></li>
+                <li><a href="about.html">Our Story</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="checkoutWhatsApp()">
+            Bag <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div class="shop-container">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 style="font-family: var(--font-heading); font-size: 3rem; color: var(--deep-rose);">The Collection</h2>
+            <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; color: #888;">Elegance in Every Stitch</p>
+        </div>
+
+        <div class="grid">
+            
+            <!-- Product 1 (Based on the yellow dress in your screenshot) -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" alt="The Mma Kailane Dress">
+                </div>
+                <div class="card-content">
+                    <h3>The Mma Kailane</h3>
+                    <p class="category">Elegant Dress</p>
+                    <p class="price">P850.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The Mma Kailane Dress', 850)">Add to Bag</button>
+            </div>
+
+            <!-- Product 2 (Based on the pink dress) -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=1000&auto=format&fit=crop" alt="The Cleopatra Dress">
+                </div>
+                <div class="card-content">
+                    <h3>The Cleopatra</h3>
+                    <p class="category">Signature Dress</p>
+                    <p class="price">P920.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The Cleopatra Dress', 920)">Add to Bag</button>
+            </div>
+
+            <!-- Product 3 (Red dress) -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?q=80&w=1000&auto=format&fit=crop" alt="The Crimson Rose Dress">
+                </div>
+                <div class="card-content">
+                    <h3>The Crimson Rose</h3>
+                    <p class="category">Evening Wear</p>
+                    <p class="price">P780.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The Crimson Rose Dress', 780)">Add to Bag</button>
+            </div>
+
+            <!-- Product 4 (Pants) -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1509551388413-e18d0ac5d495?q=80&w=1000&auto=format&fit=crop" alt="High-Waisted Trousers">
+                </div>
+                <div class="card-content">
+                    <h3>The CEO Trousers</h3>
+                    <p class="category">Premium Pants</p>
+                    <p class="price">P450.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The CEO Trousers', 450)">Add to Bag</button>
+            </div>
+
+            <!-- Product 5 (Headpiece) -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1590422743367-4b0c2b3e7b2f?q=80&w=1000&auto=format&fit=crop" alt="Royal Headpiece">
+                </div>
+                <div class="card-content">
+                    <h3>The Royal Crown</h3>
+                    <p class="category">Headpiece</p>
+                    <p class="price">P350.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The Royal Crown Headpiece', 350)">Add to Bag</button>
+            </div>
+
+            <!-- Product 6 (Another Dress) -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=1000&auto=format&fit=crop" alt="The Serene Gown">
+                </div>
+                <div class="card-content">
+                    <h3>The Serene Gown</h3>
+                    <p class="category">Custom Fit</p>
+                    <p class="price">P1100.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The Serene Gown', 1100)">Add to Bag</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-logo">BINX COLLECTION</div>
+        <div class="social-links">
+            <a href="https://www.tiktok.com/@lo_binx" target="_blank">🎵 TikTok</a>
+            <a href="https://www.instagram.com/" target="_blank">📸 Instagram</a>
+        </div>
+        <p style="font-size: 0.8rem; color: #888;">&copy; 2026 BINX Collection. Designed by Axiomiq Digital Solutions.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
