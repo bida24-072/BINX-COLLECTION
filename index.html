@@ -22,44 +22,128 @@
         </div>
     </header>
 
-    <div class="page-with-roses">
-        <div class="content-wrapper">
-            
-            <section class="hero">
-                <h1>Elegance Redefined.</h1>
-                <p>Discover exclusive, handcrafted dresses, pants, and headpieces designed for the modern woman who embraces her uniqueness.</p>
-                <button class="btn-primary" onclick="window.location.href='shop.html'">Explore The Collection</button>
-            </section>
+    <!-- Hero Section -->
+    <section class="hero-editorial">
+        <div class="hero-content">
+            <h1>Style Your Moment.</h1>
+            <p>Discover the new era of African Elegance</p>
+            <button class="btn-white" onclick="window.location.href='shop.html'">Shop The Collection</button>
+        </div>
+    </section>
 
-            <section class="values-section">
-                <h2>The BINX Philosophy</h2>
-                <div class="values-grid">
-                    <div class="value-card">
-                        <h3>Unapologetic Beauty</h3>
-                        <p>We believe every woman is a masterpiece. Our designs are crafted to highlight your natural radiance and unique essence.</p>
-                    </div>
-                    <div class="value-card">
-                        <h3>Hard Work & Hustle</h3>
-                        <p>Born from a spirit of entrepreneurship, BINX celebrates the power of making your own money and building your own empire.</p>
-                    </div>
-                    <div class="value-card">
-                        <h3>Boundless Creativity</h3>
-                        <p>From the vibrant colors to the intricate headpieces, every piece is a work of art, pushing the boundaries of fashion.</p>
-                    </div>
+    <!-- Split Editorial Section -->
+    <section class="editorial-section">
+        <div class="split-editorial">
+            <div class="split-text">
+                <h2>Crafted for the Modern Woman.</h2>
+                <p>BINX is more than clothing; it is a statement of intent. Designed by Binky & Lopang, our pieces are tailored for the woman who commands the room, celebrates her beauty, and embraces the art of the hustle.</p>
+                <button class="btn-white" style="background: var(--text-dark); color: white;" onclick="window.location.href='about.html'">Read Our Story</button>
+            </div>
+            <div class="split-image"></div>
+        </div>
+    </section>
+
+    <!-- Featured Products (Short Grid) -->
+    <section class="editorial-section" style="background-color: white;">
+        <h2 class="section-title">The Signature Pieces</h2>
+        <div class="grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" alt="The Mma Kailane">
                 </div>
-            </section>
+                <div class="card-content">
+                    <h3>The Mma Kailane</h3>
+                    <p class="price">P850.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The Mma Kailane Dress', 850)">Add to Bag</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=1000&auto=format&fit=crop" alt="The Cleopatra">
+                </div>
+                <div class="card-content">
+                    <h3>The Cleopatra</h3>
+                    <p class="price">P920.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The Cleopatra Dress', 920)">Add to Bag</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?q=80&w=1000&auto=format&fit=crop" alt="The Crimson Rose">
+                </div>
+                <div class="card-content">
+                    <h3>The Crimson Rose</h3>
+                    <p class="price">P780.00</p>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart('The Crimson Rose Dress', 780)">Add to Bag</button>
+            </div>
+        </div>
+    </section>
 
+    <!-- MASSIVE FOOTER (Inspired by ASOS) -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Help & Information</h4>
+                <ul>
+                    <li>Delivery & Returns</li>
+                    <li>Track Order</li>
+                    <li>Size Guide</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>About BINX</h4>
+                <ul>
+                    <li>Our Story</li>
+                    <li>Careers</li>
+                    <li>Contact Us</li>
+                </ul>
+            </div>
+            <div class="newsletter">
+                <h4>Hear about the best offers and latest drops first</h4>
+                <div style="margin-top: 15px;">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BINX COLLECTION. Designed by Axiomiq Digital Solutions.</p>
+        </div>
+    </footer>
+
+    <!-- PREFERENCE POP-UP -->
+    <div class="modal-overlay" id="preferencePopup">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closePopup()">&times;</span>
+            <div class="modal-image"></div>
+            <div class="modal-form">
+                <h2>Get Up To 20% Off!</h2>
+                <p>Sign up for exclusive offers, early access to drops, and style inspiration tailored to you.</p>
+                
+                <p style="font-weight: bold; margin-bottom: 10px;">* I'm interested in:</p>
+                <div class="pref-tags">
+                    <span class="pref-tag" onclick="togglePref(this)">Elegant Dresses</span>
+                    <span class="pref-tag" onclick="togglePref(this)">Premium Pants</span>
+                    <span class="pref-tag" onclick="togglePref(this)">Headpieces</span>
+                    <span class="pref-tag" onclick="togglePref(this)">Custom Orders</span>
+                </div>
+
+                <input type="email" id="popupEmail" placeholder="*Enter your email here">
+                <button class="btn-white" style="width: 100%; background: var(--text-dark);" onclick="submitPreferences()">Unlock My Offer</button>
+                <p style="font-size: 0.7rem; margin-top: 15px; color: #888;">By signing up, you agree to receive marketing communications from BINX Collection.</p>
+            </div>
         </div>
     </div>
 
-    <footer>
-        <div class="footer-logo">BINX COLLECTION</div>
-        <div class="social-links">
-            <a href="https://www.tiktok.com/@lo_binx" target="_blank">🎵 TikTok</a>
-            <a href="https://www.instagram.com/" target="_blank">📸 Instagram</a>
-        </div>
-        <p style="font-size: 0.8rem; color: #888;">&copy; 2024 BINX Collection. Designed by Axiomiq Digital Solutions.</p>
-    </footer>
+    <!-- COOKIE BANNER -->
+    <div class="cookie-banner" id="cookieBanner">
+        <p>We use cookies to give you the best experience on our site. By continuing, you agree to our use of cookies.</p>
+        <button class="cookie-btn" onclick="acceptCookies()">Accept Cookies</button>
+    </div>
 
     <script src="script.js"></script>
 </body>
